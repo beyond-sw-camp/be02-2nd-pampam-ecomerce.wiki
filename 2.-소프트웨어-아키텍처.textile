@@ -57,7 +57,7 @@ h3. 레이어드 아키텍처의 적합성 - 미니프로젝트 진행
 
 h1. 소프트웨어 아키텍처 - MSA
 
-!https://github.com/beyond-sw-camp/be02-2nd-pampam-ecomerce/assets/149215818/b12cfd50-5ca7-4b58-8f73-1abb4111b8c1!
+![msa](https://github.com/beyond-sw-camp/be02-2nd-pampam-ecomerce/assets/80888180/72a55f36-6362-4314-9682-39f1912bd832)
 
 h3. 마이크로서비스 아키텍처 (Microservices Architecture)
 
